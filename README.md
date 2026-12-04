@@ -29,3 +29,9 @@ The .com was a holding page that redirected to a lander. It had no quote form an
 ## Contact on the site
 
 Dispatch 778-549-8334, 05:30 to 18:00 Monday to Friday. 2629 Progressive Way Unit A, Abbotsford BC V2T 6H8.
+
+## Where this leads
+
+Added in December 2026, after the fact. The Squarespace site closed on 24 March 2026. The rebuild that replaced it is ShazzLazz/keylink-website from 25 March 2026 and, after the October handoff, KeylinkTransportLtd/keylink-website.
+
+Nothing above this section was rewritten to suit it.
